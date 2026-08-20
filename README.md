@@ -34,9 +34,13 @@ the deterministic test suite.
 The site has no third-party runtime dependency, analytics, cookies, account
 requirement, or autoplay.
 
-## Publication boundary
+## Publication
 
-The intended GitHub target is
-`https://github.com/buildLittleWorlds/game-of-life-field-guide`. Verify the
-exact destination before creating or pushing. Canvas receives a normal link to
-the verified public site; it does not receive an iframe.
+- Public site: https://buildlittleworlds.github.io/game-of-life-field-guide/
+- Repository: https://github.com/buildLittleWorlds/game-of-life-field-guide
+- GitHub Pages source: `main` branch, repository root
+- HTTPS: enforced
+
+The public deployment was verified in a browser after GitHub reported the
+Pages build complete. Canvas receives a normal external link to the verified
+site; it does not receive an iframe.

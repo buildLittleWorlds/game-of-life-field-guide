@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/buildLittleWorlds/game-of-life-field-guide",
+  "public_url": "https://buildlittleworlds.github.io/game-of-life-field-guide/",
+  "pages_source": {
+    "branch": "main",
+    "path": "/"
+  },
+  "https_enforced": true,
+  "initial_verified_commit": "5618e377c0679dac1968eaa1866621723a5be447",
+  "verified_at": "2026-08-20T19:09:52Z",
+  "verification": {
+    "pages_status": "built",
+    "public_browser_readback": true,
+    "chart_series": 4,
+    "grid_cells": 900,
+    "console_errors_or_warnings": 0
+  }
+}

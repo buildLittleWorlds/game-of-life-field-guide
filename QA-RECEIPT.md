@@ -2,7 +2,7 @@
 
 - Date: 2026-08-20
 - Target: local static build
-- Publication state at time of receipt: not yet published
+- Publication state: published and verified
 
 ## Deterministic checks
 
@@ -53,10 +53,18 @@ Computed WCAG contrast ratios for primary text and focus relationships:
 - Rust on White: 7.31:1
 - Green on White: 9.11:1
 
-## Remaining publication checks
+## Public deployment readback
 
-- Verify the exact GitHub repository before creation.
-- Push the tested files without adding dependencies or analytics.
-- Enable GitHub Pages from the exact default branch and root directory.
-- Read back the public URL, rerun control and console checks, and then add the
-  verified URL to the Applied AI course link map.
+- Repository: https://github.com/buildLittleWorlds/game-of-life-field-guide
+- Public URL: https://buildlittleworlds.github.io/game-of-life-field-guide/
+- GitHub Pages build: `built`
+- Pages source: `main` branch, repository root
+- HTTPS: enforced
+- Browser readback confirmed the title, H1, 900 grid cells, four chart series,
+  successful CSV load, and a working Step action.
+- Public browser console warnings/errors: none.
+
+The verified URL is recorded course-locally in `EXTERNAL-RESOURCES.md`. The
+Canvas authority reserves `canvas-links.yml` for same-course Canvas
+destinations, so the future module manifest must declare this as an exact
+`external-url` item instead.
