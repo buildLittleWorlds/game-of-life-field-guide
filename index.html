@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An accessible field guide to Conway's Game of Life and a transparent example of human-AI collaboration.">
+  <title>Living Patterns: An AI-Built Field Guide to Conway's Game of Life</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <p class="eyebrow">Instructor Build · Fundamentals of Applied AI</p>
+      <h1>Living Patterns</h1>
+      <p class="subtitle">An AI-built field guide to Conway's Game of Life—and a record of where explanation, evidence, design, computation, and human judgment meet.</p>
+      <div class="hero-pattern" aria-hidden="true">
+        <span></span><span class="live"></span><span></span><span></span><span></span>
+        <span></span><span></span><span class="live"></span><span></span><span></span>
+        <span class="live"></span><span class="live"></span><span class="live"></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Field guide sections">
+    <ul>
+      <li><a href="#rules">Rules</a></li>
+      <li><a href="#patterns">Patterns</a></li>
+      <li><a href="#history">History and emergence</a></li>
+      <li><a href="#data">Data story</a></li>
+      <li><a href="#lab">Interactive lab</a></li>
+      <li><a href="#system">Design system</a></li>
+      <li><a href="#process">Process and sources</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content" tabindex="-1">
+    <section class="section" id="rules" aria-labelledby="rules-title">
+      <p class="eyebrow">01 · Rules</p>
+      <h2 id="rules-title">A world updated one generation at a time</h2>
+      <p class="lede">Conway's Game of Life is a cellular automaton, often described as a zero-player game. A person chooses an initial pattern. After that, every cell changes according to the same local rule.</p>
+
+      <div class="callout">
+        <p><strong>B3/S23:</strong> A dead cell is born with exactly three live neighbors. A live cell survives with two or three. Every other cell is dead in the next generation.</p>
+      </div>
+
+      <div class="rule-grid">
+        <article class="card">
+          <p class="label">State</p>
+          <h3>Alive or dead</h3>
+          <p>Each square has one of two states. “Alive” and “dead” are conventional labels, not claims that the cells are biological organisms.</p>
+        </article>
+        <article class="card">
+          <p class="label">Neighborhood</p>
+          <h3>Eight nearby cells</h3>
+          <p>A cell counts horizontal, vertical, and diagonal neighbors. Its own state is not included in that count.</p>
+        </article>
+        <article class="card">
+          <p class="label">Time</p>
+          <h3>Simultaneous updates</h3>
+          <p>Every next-state decision uses the old generation. Births and deaths are then applied together, avoiding order-dependent results.</p>
+        </article>
+        <article class="card">
+          <p class="label">This exhibit</p>
+          <h3>A finite boundary</h3>
+          <p>Conventional Life uses an infinite grid. This field guide uses a finite board and treats every off-grid position as dead.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="patterns" aria-labelledby="patterns-title">
+      <p class="eyebrow">02 · Pattern gallery</p>
+      <h2 id="patterns-title">The same rules, several kinds of behavior</h2>
+      <p class="lede">These diagrams are generated from verified coordinates. They are not image-model approximations.</p>
+
+      <div class="pattern-grid">
+        <article class="card">
+          <p class="label">Still life</p>
+          <h3>Block</h3>
+          <div class="mini-grid" role="img" data-pattern-grid="block"></div>
+          <p>Each live cell has three live neighbors, and no nearby dead cell has exactly three. Nothing changes.</p>
+          <p class="coordinate-list">(0,0) (0,1) (1,0) (1,1)</p>
+        </article>
+        <article class="card">
+          <p class="label">Oscillator</p>
+          <h3>Blinker</h3>
+          <div class="mini-grid" role="img" data-pattern-grid="blinker"></div>
+          <p>A horizontal line becomes vertical, then returns. Its period is two generations.</p>
+          <p class="coordinate-list">(0,0) (0,1) (0,2)</p>
+        </article>
+        <article class="card">
+          <p class="label">Spaceship</p>
+          <h3>Glider</h3>
+          <div class="mini-grid" role="img" data-pattern-grid="glider"></div>
+          <p>After four generations, the same normalized shape appears one row and one column away.</p>
+          <p class="coordinate-list">(0,1) (1,2) (2,0) (2,1) (2,2)</p>
+        </article>
+        <article class="card">
+          <p class="label">Long-lived transient</p>
+          <h3>R-pentomino</h3>
+          <div class="mini-grid" role="img" data-pattern-grid="rPentomino"></div>
+          <p>A compact five-cell seed produces a long sequence of reorganizations. This exhibit charts only its first 128 generations.</p>
+          <p class="coordinate-list">(0,1) (0,2) (1,0) (1,1) (2,1)</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="history" aria-labelledby="history-title">
+      <p class="eyebrow">03 · History and interpretation</p>
+      <h2 id="history-title">Why call it a game—and why call the patterns emergent?</h2>
+      <p>Mathematician John Horton Conway devised Life, and Martin Gardner introduced it to a broad public in the October 1970 installment of his <em>Mathematical Games</em> column. Gardner called it a “solitaire game”: the human action lies mainly in choosing a seed and observing the consequences rather than taking alternating turns. <a href="https://doi.org/10.1038/scientificamerican1070-120">Scientific American, October 1970</a></p>
+
+      <p>Life is also a cellular automaton: a regular grid, a finite set of cell states, a neighborhood, and a rule that updates all cells in discrete steps. The simplicity of the local description makes the large-scale behavior striking. <a href="https://cs.stanford.edu/people/eroberts/courses/soco/projects/cellular-automata/beginning/howtoplay.html">Stanford computer science explanation of Life's rules</a></p>
+
+      <p>“Emergence” is useful here when it names recognizable higher-level structures—still lifes, oscillators, moving gliders—that are not separately written into B3/S23. The label remains interpretive: recognizing a glider does not mean that a cell intends to travel, nor does the simulation establish that the system is literally alive. Philosophical discussions of cellular automata emphasize that identifying an emergent feature depends partly on what observers are prepared to recognize. <a href="https://plato.stanford.edu/entries/cellular-automata/">Stanford Encyclopedia of Philosophy: Cellular Automata</a></p>
+
+      <div class="callout">
+        <p><strong>Evidence boundary:</strong> The rules and generations are computed. “Still life,” “oscillator,” and “spaceship” classify verified behavior. Claims about identity, life, intention, or social meaning are analogies or interpretations.</p>
+      </div>
+    </section>
+
+    <section class="section" id="data" aria-labelledby="data-title">
+      <p class="eyebrow">04 · Data story</p>
+      <h2 id="data-title">Population is useful—and incomplete</h2>
+      <p class="lede">The chart shows live-cell population for four seeds over 128 generations on a 160-by-160 finite grid. Generation zero is the original seed.</p>
+
+      <div class="chart-shell">
+        <ul class="chart-legend" aria-label="Chart line styles">
+          <li><span class="legend-line legend-block"></span>Block</li>
+          <li><span class="legend-line legend-blinker"></span>Blinker</li>
+          <li><span class="legend-line legend-glider"></span>Glider</li>
+          <li><span class="legend-line legend-r"></span>R-pentomino</li>
+        </ul>
+        <svg id="population-chart" role="img" aria-labelledby="chart-title chart-description"></svg>
+        <p id="chart-status">Loading the chart from the verified CSV…</p>
+      </div>
+
+      <p>The block, blinker, and glider retain four, three, and five live cells respectively. A population-only chart therefore hides the difference between stability, oscillation, and movement. The R-pentomino's changing population reveals continuing activity but still does not show its shape or location.</p>
+      <p><a href="data/pattern-populations.csv" download>Download the population dataset (CSV)</a>. The repository generates this file from the same versioned Life function used in the tests.</p>
+    </section>
+
+    <section class="section" id="lab" aria-labelledby="lab-title">
+      <p class="eyebrow">05 · Interactive lab</p>
+      <h2 id="lab-title">Change the seed; keep the rule</h2>
+      <p class="lede">Choose a preset or edit the grid. Nothing moves until you press Start or Step.</p>
+
+      <div class="lab-layout">
+        <div class="lab-controls">
+          <label for="preset"><strong>Starting pattern</strong></label>
+          <select id="preset">
+            <option value="block">Block</option>
+            <option value="blinker">Blinker</option>
+            <option value="glider" selected>Glider</option>
+            <option value="rPentomino">R-pentomino</option>
+          </select>
+
+          <div class="control-group" aria-label="Simulation controls">
+            <button id="start-pause" type="button" aria-pressed="false">Start</button>
+            <button id="step" type="button">Step</button>
+            <button id="reset" type="button">Reset</button>
+            <button id="clear" type="button">Clear</button>
+          </div>
+
+          <div class="status-row" aria-label="Simulation status">
+            <span>Generation: <strong id="generation-value">0</strong></span>
+            <span>Live cells: <strong id="population-value">5</strong></span>
+          </div>
+          <p class="grid-instructions">Keyboard: Tab enters the grid; arrow keys move between cells; Space or Enter toggles the focused cell. Reset restores the selected preset even after Clear.</p>
+          <p id="lab-announcement" class="visually-hidden" aria-live="polite"></p>
+        </div>
+
+        <div>
+          <div id="life-grid" class="life-grid" role="grid" aria-label="Thirty by thirty finite Game of Life grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="system" aria-labelledby="system-title">
+      <p class="eyebrow">06 · Design system</p>
+      <h2 id="system-title">A restrained visual grammar</h2>
+      <p class="lede">The system begins with the Lindenwood Canvas profile, then becomes more expressive on the public site without turning arbitrary pixels into fake Life patterns.</p>
+
+      <div class="token-grid">
+        <article class="card"><div class="token-swatch swatch-black"></div><h3>Black</h3><p>Live cells, primary hierarchy, and strong boundaries.</p><p class="coordinate-list">#000000</p></article>
+        <article class="card"><div class="token-swatch swatch-white"></div><h3>White</h3><p>Dead cells and the primary reading surface.</p><p class="coordinate-list">#FFFFFF</p></article>
+        <article class="card"><div class="token-swatch swatch-gold"></div><h3>Lindenwood gold</h3><p>Grid lines, borders, focus relationships, and identity.</p><p class="coordinate-list">#B5A36A</p></article>
+        <article class="card"><div class="token-swatch swatch-pale"></div><h3>Pale gold</h3><p>Quiet supporting surfaces and bounded instructions.</p><p class="coordinate-list">#F4F1E9</p></article>
+      </div>
+
+      <div class="component-grid">
+        <article class="card"><p class="label">Foundation</p><h3>Block</h3><p>Used for stable reference material and ordinary Canvas Pages.</p></article>
+        <article class="card"><p class="label">Iteration</p><h3>Blinker</h3><p>Used for assignments, revision, and other repeated work.</p></article>
+        <article class="card"><p class="label">Movement</p><h3>Glider</h3><p>Used for discussion and ideas traveling through a community.</p></article>
+      </div>
+
+      <div class="callout">
+        <p><strong>Accessibility rule:</strong> Repeated motifs are decorative and hidden from assistive output. Diagrams that teach a pattern include the pattern name, coordinates, and behavior in text.</p>
+      </div>
+    </section>
+
+    <section class="section" id="process" aria-labelledby="process-title">
+      <p class="eyebrow">07 · Process and sources</p>
+      <h2 id="process-title">What AI contributed—and what remained human work</h2>
+
+      <div class="process-grid">
+        <article class="card"><h3>AI contributions</h3><p>ChatGPT supported explanation, iteration, research organization, visual ideation, data interpretation, specification, and reflection. Codex supported implementation, tests, accessibility repair, and deployment preparation.</p></article>
+        <article class="card"><h3>Human decisions</h3><p>The instructor chose the purpose, audience, source boundary, metaphors, design direction, project scope, acceptance tests, and publication threshold.</p></article>
+        <article class="card"><h3>Deterministic checks</h3><p>One versioned Life function generates the interactive steps and the population dataset. Tests establish block stability, blinker period two, glider translation, and finite non-wrapping boundaries.</p></article>
+        <article class="card"><h3>Rejected shortcuts</h3><p>Generated imagery was not accepted as authentic pattern geometry. Fluent prose was not accepted as sourced history. Deployment was not treated as proof of correctness.</p></article>
+      </div>
+
+      <h3>Five-part evidence record</h3>
+      <dl class="evidence-list">
+        <dt>Purpose</dt><dd>Help first-year nontechnical students understand Life while demonstrating transferable applied-AI practices.</dd>
+        <dt>AI contribution</dt><dd>Accelerate exploration, drafting, comparison, analysis, construction, and review.</dd>
+        <dt>Human contribution</dt><dd>Define the problem, select evidence, make design and scope decisions, inspect failures, and accept responsibility for publication.</dd>
+        <dt>Check</dt><dd>Use sources, deterministic simulation, tests, keyboard inspection, narrow-layout review, and accessibility checks.</dd>
+        <dt>Result</dt><dd>A public field guide whose computation is reproducible and whose interpretations are labeled rather than disguised as facts.</dd>
+      </dl>
+
+      <h3>Sources</h3>
+      <ul>
+        <li>Gardner, Martin. “Mathematical Games: The Fantastic Combinations of John Conway's New Solitaire Game ‘Life.’” <em>Scientific American</em> 223, no. 4 (October 1970), 120–123. <a href="https://doi.org/10.1038/scientificamerican1070-120">doi:10.1038/scientificamerican1070-120</a>.</li>
+        <li>Roberts, Eric. “Game of Life: How to Play.” Stanford Computer Science. <a href="https://cs.stanford.edu/people/eroberts/courses/soco/projects/cellular-automata/beginning/howtoplay.html">Rules and simultaneous updates</a>.</li>
+        <li>“Cellular Automata.” <em>Stanford Encyclopedia of Philosophy</em>. <a href="https://plato.stanford.edu/entries/cellular-automata/">Philosophical context and emergence</a>.</li>
+        <li>LifeWiki contributors. “Conway's Game of Life.” <a href="https://conwaylife.com/wiki/Conway%27s_Game_of_Life">Community-maintained rule and pattern reference</a>.</li>
+      </ul>
+
+      <h3>Accessibility statement</h3>
+      <p>The site uses semantic headings, a skip link, high-contrast text, visible focus, redundant chart line styles, text descriptions for instructional patterns, and a keyboard-operable grid with roving focus. The simulation never autoplays. No information depends on animation or color alone.</p>
+
+      <h3>Known limitations</h3>
+      <p>The interactive lab uses a finite 30-by-30 board rather than Life's conventional infinite universe. The chart summarizes population rather than shape or position. The selected patterns represent only a tiny part of the larger Life community. These constraints keep the field guide bounded and inspectable.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>Living Patterns</strong> is the Fall 2026 instructor project for CAH 20501: Fundamentals of Applied AI.</p>
+      <p><a href="#main-content">Return to the beginning</a></p>
+    </div>
+  </footer>
+</body>
+</html>

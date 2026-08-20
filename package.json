@@ -1,0 +1,11 @@
+{
+  "name": "living-patterns-field-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate-data": "node scripts/generate-data.mjs",
+    "test": "node --test",
+    "check": "npm run generate-data && npm test"
+  }
+}
