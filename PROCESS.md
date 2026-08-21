@@ -30,6 +30,22 @@ approval.
 - The dataset is regenerated from the same implementation.
 - The interface requires user action to start and supports keyboard control.
 - The site uses no analytics, cookies, accounts, or third-party runtime.
+- Static checks cover eight stable teaching anchors, unique IDs, local link
+  targets, HTTPS evidence routes, heading order, runtime boundaries, and dated
+  reconstruction labels; embedded frames and objects are prohibited.
+
+## Later teaching evidence
+
+On 2026-08-21, the finished project was used to create `behind-the-build.html`
+and eight supporting records under `evidence/`. These artifacts reconstruct
+module-shaped checkpoints for teaching after the fact. Each one is dated and
+explicitly states that it is not an original prompt transcript or an eight-week
+commit history. Fresh AI drafts are labeled; calculations are rerun from local
+data; versioned and interpretive evidence remain distinct.
+
+The companion offers two equal stretch routes: ambitious work in any medium
+and an optional static website/GitHub path. It does not turn code, a public
+repository, or deployment into a course requirement.
 
 ## Result and limitations
 
@@ -37,4 +53,5 @@ The result is a bounded educational field guide, not an exhaustive pattern
 encyclopedia. Its finite grid differs from the conventional infinite Life
 universe. Population data cannot reveal shape or movement. Emergence is
 presented as an interpretive concept rather than proof of literal life or
-purpose.
+purpose. The later teaching evidence makes the project’s ambition inspectable
+without claiming that those records drove the original build.

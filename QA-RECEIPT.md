@@ -64,7 +64,50 @@ Computed WCAG contrast ratios for primary text and focus relationships:
   successful CSV load, and a working Step action.
 - Public browser console warnings/errors: none.
 
-The verified URL is recorded course-locally in `EXTERNAL-RESOURCES.md`. The
-Canvas authority reserves `canvas-links.yml` for same-course Canvas
-destinations, so the future module manifest must declare this as an exact
-`external-url` item instead.
+The verified URL is recorded course-locally in `EXTERNAL-RESOURCES.md`. At the
+time of this August 20 receipt, the Canvas module item was still the next
+course-shell step. The course now contains that exact external-URL item; its
+current Canvas destination and readback evidence remain course-local rather
+than being copied into this public repository.
+
+## 2026-08-21 local teaching-expansion check
+
+Target: local working branch `codex/living-patterns-course-labs`. No push or
+deployment was attempted, and the public readback above does not verify these
+later files.
+
+### Automated checks
+
+`npm run check` regenerated 516 CSV observations and passed both suites:
+
+- 8 of 8 original deterministic Life/data tests;
+- 7 of 7 new site tests covering the eight stable module anchors, unique IDs,
+  existing local targets and named fragments, HTTPS evidence routes, heading
+  order, absence of remote runtime, embedded frames/objects, tracking hooks, or
+  autoplay behavior, and eight dated reconstruction records.
+
+### Browser checks
+
+- `behind-the-build.html` rendered one H1, eight named module sections, six
+  accessible table regions, and direct links to all eight full evidence files.
+- At 1440 pixels, the page had no horizontal overflow; the title, orientation,
+  navigation, and opening evidence route rendered as intended.
+- At 390 by 844 pixels, the page had no document-level horizontal overflow;
+  evidence grids became one column and wide tables remained inside explicitly
+  scrollable regions.
+- The Module 4 route landed at `#module-04` and showed all three direction
+  cards, the reconstruction label, and the token table.
+- Keyboard Tab exposed the skip link with a three-pixel gold outline and a
+  black two-pixel surround.
+- The existing field guide still loaded 900 grid cells, four chart series, and
+  the generated-CSV status without warnings or errors.
+- Step moved the simulator from generation 0 to 1. Enter toggled the first
+  cell; Arrow Right moved focus to row 1, column 2; Space toggled that cell.
+- At 390 pixels, the simulator remained one column, its grid was 358 pixels
+  wide, and the document had no horizontal overflow.
+
+### Remaining publication gate
+
+An authorized publication still requires a new GitHub Pages build and browser
+readback of the delivered `behind-the-build.html` route. Until then, only the
+original August 20 field guide deployment is verified public.

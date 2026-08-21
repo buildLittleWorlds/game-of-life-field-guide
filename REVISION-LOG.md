@@ -17,3 +17,20 @@ Browser testing found that arrow-key focus worked but native button activation
 was inconsistent for grid cells. Added explicit, default-preventing Enter and
 Space handling. Retesting confirmed that both keys toggle the focused cell
 exactly once.
+
+## 2026-08-21 — Behind the Build teaching expansion
+
+- Added an eight-module `behind-the-build.html` companion and linked it from
+  the field guide navigation and process section.
+- Added eight dated evidence records that identify themselves as later
+  teaching reconstructions rather than original transcripts or commit history.
+- Added medium-neutral stretch prompts alongside an explicitly optional static
+  website/GitHub path for every module.
+- Added worked evidence for prompt revision, deterministic correction, source
+  boundaries, visual selection, data interpretation, project planning,
+  implementation and repair, and accepted/revised/rejected critique.
+- Added seven static tests for stable anchors, unique IDs, link targets, HTTPS
+  evidence routes, heading order, local-runtime constraints, and honest labels;
+  retained all eight deterministic Life/data tests.
+- Completed local desktop and 390-pixel browser review. This expansion was not
+  pushed or deployed; the August 20 public receipt does not cover it.

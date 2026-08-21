@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Eight transparent teaching reconstructions showing how prompting, checking, research, design, data, planning, implementation, and reflection shaped Living Patterns.">
+  <title>Behind the Build · Living Patterns</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header subpage-header">
+    <div class="header-inner">
+      <p class="breadcrumb"><a href="index.html">Living Patterns field guide</a> / Behind the Build</p>
+      <p class="eyebrow">Instructor project evidence · Fundamentals of Applied AI</p>
+      <h1>Behind the Build</h1>
+      <p class="subtitle">Eight honest reconstructions of how a bounded idea became a sourced, tested, accessible public project—and where human judgment still mattered.</p>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Behind the Build sections">
+    <ul>
+      <li><a href="#orientation">Start here</a></li>
+      <li><a href="#module-01">1 · Prompting</a></li>
+      <li><a href="#module-02">2 · Checking</a></li>
+      <li><a href="#module-03">3 · Research</a></li>
+      <li><a href="#module-04">4 · Design</a></li>
+      <li><a href="#module-05">5 · Data</a></li>
+      <li><a href="#module-06">6 · Planning</a></li>
+      <li><a href="#module-07">7 · Building</a></li>
+      <li><a href="#module-08">8 · Handoff</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content" tabindex="-1">
+    <section class="section" id="orientation" aria-labelledby="orientation-title">
+      <p class="eyebrow">Orientation</p>
+      <h2 id="orientation-title">A teaching record, not a manufactured origin story</h2>
+      <p class="lede">The original field guide was built before these eight module records existed. On August 21, 2026, the records below were created to make the work inspectable for students. They reconstruct plausible checkpoints using the finished project, its code, its sources, its two original commits, and fresh AI work generated specifically for this teaching record.</p>
+
+      <div class="callout">
+        <p><strong>Evidence boundary:</strong> Nothing here is presented as a transcript of the original build. Fresh model drafts are labeled. Later analysis is dated. Verified computation is separated from interpretation. The repository does not pretend to preserve an eight-week development history.</p>
+      </div>
+
+      <p>This is one example of ambition, not a required project form. A student can apply the same practices to an essay, podcast, exhibition, lesson, community guide, performance, dataset, or another medium. The website and GitHub route is always optional.</p>
+
+      <ul class="module-jump-list">
+        <li><a href="#module-01">Module 1<br>Prompt to explanation</a></li>
+        <li><a href="#module-02">Module 2<br>Prediction to result</a></li>
+        <li><a href="#module-03">Module 3<br>Claim to source</a></li>
+        <li><a href="#module-04">Module 4<br>Direction to design</a></li>
+        <li><a href="#module-05">Module 5<br>Dataset to story</a></li>
+        <li><a href="#module-06">Module 6<br>Experiments to brief</a></li>
+        <li><a href="#module-07">Module 7<br>Brief to website</a></li>
+        <li><a href="#module-08">Module 8<br>Artifact to handoff</a></li>
+      </ul>
+    </section>
+
+    <section class="section build-module" id="module-01" aria-labelledby="module-01-title">
+      <p class="eyebrow">Module 01 · Prompting and revision</p>
+      <h2 id="module-01-title">From a fluent explanation to a bounded public one</h2>
+      <p class="reconstruction-note"><strong>Reconstruction notice:</strong> Created August 21, 2026, after the original site build. The prompts and draft excerpt below are fresh teaching examples, not recovered original-session outputs.</p>
+
+      <h3>Fresh prompt progression</h3>
+      <ol class="decision-list">
+        <li><strong>Open:</strong> “Explain Conway’s Game of Life to a first-year student who has never studied computing.”</li>
+        <li><strong>Bounded:</strong> “Explain B3/S23, simultaneous updating, and the difference between conventional ‘alive/dead’ labels and literal biological life. Do not imply intention.”</li>
+        <li><strong>Publication-shaped:</strong> “Draft a 120-word rules section for an accessible field guide. Name the finite-boundary choice used in this exhibit and keep interpretation separate from computation.”</li>
+      </ol>
+
+      <div class="comparison-grid">
+        <article class="evidence-panel">
+          <p class="status-label">Fresh model draft</p>
+          <h3>Before human revision</h3>
+          <blockquote><p>Each square is alive or dead. If it has the right number of neighbors, it survives; otherwise it dies. New life appears when cells gather together, and complex organisms can emerge from these simple choices.</p></blockquote>
+          <p>The prose is readable, but “right number” is vague, “choices” implies agency, “organisms” overclaims, and the update and boundary rules are missing.</p>
+        </article>
+        <article class="evidence-panel">
+          <p class="status-label">Published revision</p>
+          <h3>After human decisions</h3>
+          <blockquote><p>A dead cell is born with exactly three live neighbors. A live cell survives with two or three. Every other cell is dead in the next generation.</p></blockquote>
+          <p>The final section also defines eight-cell neighborhoods, simultaneous updates, conventional state labels, and the exhibit’s finite boundary.</p>
+        </article>
+      </div>
+
+      <h3>Human revision decision</h3>
+      <p>Keep the familiar vocabulary because it helps readers enter the system, but explicitly deny the biological and intentional meanings that the metaphors can smuggle in. Add the implementation-specific finite-boundary choice so the explanation matches what the code actually does.</p>
+
+      <div class="route-grid">
+        <article class="path-card"><h3>Stretch in any medium</h3><p>Take one fluent paragraph from your project. Mark what is vague, implied, or unsupported; then revise it so a reader can see its boundary and the human decision behind it.</p></article>
+        <article class="path-card"><h3>Optional website/GitHub path</h3><p>Turn the revised explanation into a semantic page section with a heading, short paragraphs, and an accessible callout. Keep the work local or private if public deployment does not serve the project.</p></article>
+      </div>
+
+      <p class="module-links"><a href="index.html#rules">Read the final rules section</a><a href="evidence/2026-08-21-module-01.md">Open the full Module 1 evidence record</a></p>
+    </section>
+
+    <section class="section build-module" id="module-02" aria-labelledby="module-02-title">
+      <p class="eyebrow">Module 02 · Checking and correction</p>
+      <h2 id="module-02-title">A confident prediction meets deterministic coordinates</h2>
+      <p class="reconstruction-note"><strong>Reconstruction notice:</strong> Created August 21, 2026, after the original site build. The unverified prediction is a fresh teaching example; the coordinate results come from the versioned Life function and test suite.</p>
+
+      <div class="comparison-grid">
+        <article class="evidence-panel">
+          <p class="status-label">Fresh unverified prediction</p>
+          <h3>What the model said first</h3>
+          <blockquote><p>A horizontal blinker becomes vertical after one generation and returns to a horizontal line shifted one cell to the right after two generations.</p></blockquote>
+          <p>The first clause is correct. The claimed shift is fluent and wrong.</p>
+        </article>
+        <article class="evidence-panel">
+          <p class="status-label">Deterministic check</p>
+          <h3>What the implementation produced</h3>
+          <p>Using zero-based <code>(row,column)</code> coordinates and the seed origin <code>[5,4]</code>:</p>
+          <ul>
+            <li>Generation 0: <code>(5,4) (5,5) (5,6)</code></li>
+            <li>Generation 1: <code>(4,5) (5,5) (6,5)</code></li>
+            <li>Generation 2: <code>(5,4) (5,5) (5,6)</code></li>
+          </ul>
+        </article>
+      </div>
+
+      <h3>Correction and verified result</h3>
+      <p>The blinker has period two: after two generations it returns to the same coordinates, not merely the same normalized shape. The test requires equality with the starting grid, so a shifted line would fail.</p>
+
+      <div class="callout">
+        <p><strong>Transferable check:</strong> Ask AI for a prediction before running the check. Preserve the prediction, name the comparison, report the result honestly, and revise the claim. The point is not to catch AI being “bad”; it is to make verification part of the workflow.</p>
+      </div>
+
+      <div class="route-grid">
+        <article class="path-card"><h3>Stretch in any medium</h3><p>Choose one claim your project can check against a source, observation, calculation, rubric, or small trial. Record the prediction and the result even when they agree.</p></article>
+        <article class="path-card"><h3>Optional website/GitHub path</h3><p>Add one repeatable check to a project repository, or run the existing Life tests and explain what one assertion establishes—and what it does not.</p></article>
+      </div>
+
+      <p class="module-links"><a href="index.html#patterns">Compare the published pattern descriptions</a><a href="evidence/2026-08-21-module-02.md">Open the full Module 2 evidence record</a></p>
+    </section>
+
+    <section class="section build-module" id="module-03" aria-labelledby="module-03-title">
+      <p class="eyebrow">Module 03 · Research and source boundaries</p>
+      <h2 id="module-03-title">From plausible claims to a traceable public history</h2>
+      <p class="reconstruction-note"><strong>Reconstruction notice:</strong> Created August 21, 2026, after the original site build. This claim audit reconstructs the evidence decisions visible in the finished page; it is not an original research log.</p>
+
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Claim audit table">
+        <table>
+          <caption>Claim table and publication decisions</caption>
+          <thead><tr><th scope="col">Candidate claim</th><th scope="col">Evidence route</th><th scope="col">Decision</th></tr></thead>
+          <tbody>
+            <tr><td>Conway invented Life in 1970.</td><td>Gardner’s October 1970 article documents the public presentation, not the exact moment of invention.</td><td>Revise to: Conway devised Life; Gardner introduced it to a broad public in October 1970.</td></tr>
+            <tr><td>Every cell updates from the same old generation.</td><td>Stanford’s rules explanation and the local <code>nextGeneration</code> implementation.</td><td>Accept and explain as simultaneous updating.</td></tr>
+            <tr><td>A glider is a living thing that chooses to travel.</td><td>Computed generations establish translated shape, not life or intention.</td><td>Reject as a factual claim; retain movement language only as a labeled pattern classification.</td></tr>
+            <tr><td>Emergence is simply complexity from simplicity.</td><td>The Stanford Encyclopedia of Philosophy shows that observer recognition and levels of description matter.</td><td>Revise: emergence is useful here for recognized higher-level structures not separately encoded in B3/S23.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Source passage trail</h3>
+      <ul class="decision-list">
+        <li><a href="https://doi.org/10.1038/scientificamerican1070-120">Gardner, Scientific American (October 1970)</a>: date and public framing as a solitaire game.</li>
+        <li><a href="https://cs.stanford.edu/people/eroberts/courses/soco/projects/cellular-automata/beginning/howtoplay.html">Stanford Computer Science</a>: B3/S23 behavior and simultaneous updates.</li>
+        <li><a href="https://plato.stanford.edu/entries/cellular-automata/">Stanford Encyclopedia of Philosophy</a>: philosophical context for cellular automata and emergence.</li>
+        <li><a href="https://conwaylife.com/wiki/Conway%27s_Game_of_Life">LifeWiki</a>: community-maintained pattern and rule reference.</li>
+      </ul>
+
+      <h3>Correction that changed the page</h3>
+      <p>The public history does not say that a moving pattern is literally alive or that the rules prove intention. It distinguishes computed behavior, community classification, and philosophical interpretation.</p>
+
+      <div class="route-grid">
+        <article class="path-card"><h3>Stretch in any medium</h3><p>Build a four-row claim table for your own project: claim, evidence, decision, and final wording. A rejected claim is useful evidence of judgment.</p></article>
+        <article class="path-card"><h3>Optional website/GitHub path</h3><p>Publish a short source trail beside the claim it supports. Link to stable sources and keep computational evidence separate from prose authority.</p></article>
+      </div>
+
+      <p class="module-links"><a href="index.html#history">Read the published history and emergence section</a><a href="evidence/2026-08-21-module-03.md">Open the full Module 3 evidence record</a></p>
+    </section>
+
+    <section class="section build-module" id="module-04" aria-labelledby="module-04-title">
+      <p class="eyebrow">Module 04 · Visual direction and accessibility</p>
+      <h2 id="module-04-title">Three directions, one selected system</h2>
+      <p class="reconstruction-note"><strong>Reconstruction notice:</strong> Created August 21, 2026, after the original site build. The three-direction comparison is a later design reconstruction based on the finished system and its documented constraints.</p>
+
+      <div class="evidence-grid">
+        <article class="evidence-panel"><p class="status-label">Direction A · Not selected</p><h3>Biomorphic garden</h3><p>Soft greens, tendril-like cells, and organic language. Memorable, but it risks turning conventional “life” vocabulary into a biological claim.</p></article>
+        <article class="evidence-panel"><p class="status-label">Direction B · Not selected</p><h3>Neon data console</h3><p>Dense panels, glowing animation, and terminal styling. Energetic, but it foregrounds technical spectacle and creates avoidable motion and contrast work.</p></article>
+        <article class="evidence-panel"><p class="status-label">Direction C · Selected</p><h3>Restrained field guide</h3><p>Black and white structure, Lindenwood gold relationships, authentic pattern geometry, semantic cards, and optional interaction.</p></article>
+      </div>
+
+      <h3>Selection criteria</h3>
+      <p>The field-guide direction best supported reading clarity, evidence boundaries, institutional kinship, genuine Life geometry, keyboard access, and a credible connection to the restrained Canvas visual system.</p>
+
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Verified visual motifs and design tokens">
+        <table>
+          <caption>Verified motifs, tokens, and accessibility treatments</caption>
+          <thead><tr><th scope="col">Element</th><th scope="col">Verified basis</th><th scope="col">Treatment</th></tr></thead>
+          <tbody>
+            <tr><td>Block</td><td><code>(0,0) (0,1) (1,0) (1,1)</code></td><td>Stable reference and foundation motif.</td></tr>
+            <tr><td>Blinker</td><td><code>(0,0) (0,1) (0,2)</code>, period two</td><td>Iteration motif; text names the behavior.</td></tr>
+            <tr><td>Glider</td><td><code>(0,1) (1,2) (2,0) (2,1) (2,2)</code></td><td>Movement motif; coordinates prevent decorative approximation.</td></tr>
+            <tr><td>Core palette</td><td><code>#000000</code>, <code>#FFFFFF</code>, <code>#B5A36A</code>, <code>#F4F1E9</code></td><td>Gold is relational, not the only carrier of meaning.</td></tr>
+            <tr><td>Focus</td><td>Gold outline, black surround; rust inside the grid</td><td>Visible keyboard focus on links, controls, and cells.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p><strong>Accessibility decision:</strong> Decorative repeated motifs are hidden from assistive output. Instructional patterns supply a name, coordinate list, and behavior in text. The simulation waits for user action and works by keyboard.</p>
+      </div>
+
+      <div class="route-grid">
+        <article class="path-card"><h3>Stretch in any medium</h3><p>Generate or sketch three genuinely different directions. Choose with named criteria tied to audience and purpose, then record why the other two were not selected.</p></article>
+        <article class="path-card"><h3>Optional website/GitHub path</h3><p>Express the selected direction as reusable CSS tokens and semantic components. Check focus, contrast, heading structure, and a 390-pixel layout.</p></article>
+      </div>
+
+      <p class="module-links"><a href="index.html#system">Inspect the published design system</a><a href="evidence/2026-08-21-module-04.md">Open the full Module 4 evidence record</a></p>
+    </section>
+
+    <section class="section build-module" id="module-05" aria-labelledby="module-05-title">
+      <p class="eyebrow">Module 05 · Data and bounded interpretation</p>
+      <h2 id="module-05-title">From generated rows to a claim the chart can support</h2>
+      <p class="reconstruction-note"><strong>Reconstruction notice:</strong> Created August 21, 2026, after the original site build. The calculations below were rerun from the versioned CSV for this teaching record; they are not remembered values from an earlier conversation.</p>
+
+      <h3>Dataset definition</h3>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="CSV field definitions">
+        <table>
+          <caption><code>data/pattern-populations.csv</code></caption>
+          <thead><tr><th scope="col">Field</th><th scope="col">Meaning</th><th scope="col">Boundary</th></tr></thead>
+          <tbody>
+            <tr><td><code>pattern</code></td><td>Stable machine-readable seed name.</td><td>Four selected examples only.</td></tr>
+            <tr><td><code>pattern_label</code></td><td>Human-readable pattern name.</td><td>A label, not an outcome.</td></tr>
+            <tr><td><code>generation</code></td><td>Integer from 0 through 128.</td><td>Generation 0 is the supplied seed.</td></tr>
+            <tr><td><code>live_cells</code></td><td>Count of live cells on a 160-by-160 finite board.</td><td>Does not record shape, position, or meaning.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="evidence-grid">
+        <article class="evidence-panel"><p class="number-stat">516</p><h3>Unique observations</h3><p>Four patterns × 129 generations. The structural check verifies each pattern-generation key appears once.</p></article>
+        <article class="evidence-panel"><p class="number-stat">173</p><h3>Sample maximum</h3><p>The R-pentomino reaches 173 live cells at generation 125 in this bounded 128-generation sample.</p></article>
+        <article class="evidence-panel"><p class="number-stat">+159</p><h3>Checked net change</h3><p>R-pentomino population changes from 5 at generation 0 to 164 at generation 128: <code>164 − 5 = 159</code>.</p></article>
+      </div>
+
+      <h3>Interpretation and unsupported conclusion</h3>
+      <p><strong>Supported:</strong> population distinguishes the changing R-pentomino sample from the constant-population block, blinker, and glider. <strong>Not supported:</strong> rising population proves rising complexity, intelligence, health, or progress. Even constant population hides the difference between stillness, oscillation, and movement.</p>
+
+      <div class="route-grid">
+        <article class="path-card"><h3>Stretch in any medium</h3><p>Define each field in a small dataset, check one calculation, make one bounded interpretation, and name one tempting conclusion the data cannot support.</p></article>
+        <article class="path-card"><h3>Optional website/GitHub path</h3><p>Add a downloadable CSV and an accessible chart or table. Generate derived data from the same versioned logic used by the project’s checks.</p></article>
+      </div>
+
+      <p class="module-links"><a href="index.html#data">View the published chart</a><a href="data/pattern-populations.csv" download>Download the CSV</a><a href="evidence/2026-08-21-module-05.md">Open the full Module 5 evidence record</a></p>
+    </section>
+
+    <section class="section build-module" id="module-06" aria-labelledby="module-06-title">
+      <p class="eyebrow">Module 06 · Planning and scope</p>
+      <h2 id="module-06-title">From experiments to a decision-complete brief</h2>
+      <p class="reconstruction-note"><strong>Reconstruction notice:</strong> Created August 21, 2026, after the original site build. This brief documents the finished project’s governing decisions after the fact; it is not backdated or presented as the original pre-build specification.</p>
+
+      <div class="evidence-grid">
+        <article class="evidence-panel"><h3>Goal and audience</h3><p>Help first-year nontechnical students understand Life while making applied-AI practices visible to readers who may never inspect code.</p></article>
+        <article class="evidence-panel"><h3>Deliverable</h3><p>A public, dependency-free field guide with sourced explanation, verified pattern examples, a generated dataset, an accessible chart, and a keyboard-operable simulator.</p></article>
+        <article class="evidence-panel"><h3>Non-goals</h3><p>Not an exhaustive Life encyclopedia, game engine, AI chatbot, account-based service, student template, or proof that emergent patterns are literally alive.</p></article>
+      </div>
+
+      <h3>Information architecture</h3>
+      <ol class="decision-list">
+        <li>Rules establish the system and implementation boundary.</li>
+        <li>Patterns make different behaviors visible.</li>
+        <li>History and emergence separate sources from interpretation.</li>
+        <li>Data shows both analytical value and loss.</li>
+        <li>The lab supports user-controlled exploration.</li>
+        <li>The design system, process, sources, and limitations expose the build.</li>
+      </ol>
+
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Component inventory and acceptance tests">
+        <table>
+          <caption>Component inventory and minimum acceptance</caption>
+          <thead><tr><th scope="col">Component</th><th scope="col">Acceptance test</th></tr></thead>
+          <tbody>
+            <tr><td>Life engine</td><td>Block, blinker, glider, and finite-boundary results are deterministic.</td></tr>
+            <tr><td>Pattern gallery</td><td>Geometry comes from versioned coordinates and includes text equivalents.</td></tr>
+            <tr><td>Data story</td><td>CSV regenerates from the Life function; chart does not overstate population.</td></tr>
+            <tr><td>Interactive lab</td><td>No automatic start; pointer and keyboard paths work; reset and clear remain distinct.</td></tr>
+            <tr><td>Research layer</td><td>Historical claims link to named sources; interpretive claims are labeled.</td></tr>
+            <tr><td>Static delivery</td><td>No backend, API key, account, analytics, cookie, paid tool, or third-party runtime.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Explicit exclusions</h3>
+      <p>No iframe, generative image dependency, remote JavaScript library, server-side storage, user tracking, or automatic animation. Public GitHub hosting is a delivery choice rather than part of the intellectual requirement.</p>
+
+      <div class="route-grid">
+        <article class="path-card"><h3>Stretch in any medium</h3><p>Write a one-page brief that settles purpose, audience, deliverable, exclusions, component order, and acceptance evidence before expanding the project.</p></article>
+        <article class="path-card"><h3>Optional website/GitHub path</h3><p>Translate the brief into a static-site repository map. Keep the first build dependency-free unless added complexity clearly earns its place.</p></article>
+      </div>
+
+      <p class="module-links"><a href="index.html">Inspect the delivered information architecture</a><a href="evidence/2026-08-21-module-06.md">Open the full Module 6 evidence record</a></p>
+    </section>
+
+    <section class="section build-module" id="module-07" aria-labelledby="module-07-title">
+      <p class="eyebrow">Module 07 · Implementation, repair, and publication</p>
+      <h2 id="module-07-title">From approved brief to a tested website</h2>
+      <p class="reconstruction-note"><strong>Reconstruction notice:</strong> Created August 21, 2026, after the original site build and initial deployment. The repository facts and repair come from versioned records; the module framing is later teaching documentation.</p>
+
+      <h3>Repository map</h3>
+      <div class="evidence-grid">
+        <article class="evidence-panel"><h3>Content and interface</h3><p><code>index.html</code> holds semantic content, <code>styles.css</code> the visual system, and <code>app.js</code> the grid, chart, and controls.</p></article>
+        <article class="evidence-panel"><h3>Computation and data</h3><p><code>life.js</code> is the pure finite-grid engine. <code>scripts/generate-data.mjs</code> creates the versioned CSV from the same logic.</p></article>
+        <article class="evidence-panel"><h3>Evidence and checks</h3><p><code>tests/</code>, the source record, process record, revision log, publication metadata, and QA receipt make claims inspectable.</p></article>
+      </div>
+
+      <h3>Test evidence and repaired defect</h3>
+      <p>The original suite contains eight deterministic Life tests: block stability, blinker period, glider translation, finite boundaries, seed and series length, retained populations, R-pentomino boundary clearance, and CSV uniqueness. This teaching expansion adds static checks for anchors, IDs, link targets, HTTPS evidence routes, heading order, local runtime boundaries, and reconstruction labels.</p>
+      <p>Browser QA found that arrow-key focus worked while native Enter and Space activation was inconsistent for grid cells. The repair added explicit, default-preventing keyboard handling. Retesting confirmed one toggle per activation.</p>
+
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Revision and deployment sequence">
+        <table>
+          <caption>Recorded sequence without invented weekly commits</caption>
+          <thead><tr><th scope="col">Stage</th><th scope="col">Evidence</th><th scope="col">Status boundary</th></tr></thead>
+          <tbody>
+            <tr><td>Initial build and repair</td><td>Commit <code>5618e37</code> plus the August 20 revision and QA records.</td><td>Built and tested locally.</td></tr>
+            <tr><td>GitHub Pages verification</td><td>Commit <code>c810d6c</code> and <code>PUBLICATION.json</code>.</td><td>Original field guide verified public August 20, 2026.</td></tr>
+            <tr><td>Teaching evidence expansion</td><td>This dated Behind the Build route and eight records.</td><td>Later work; it requires its own publication readback and must not be mistaken for original build history.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Publication sequence</h3>
+      <ol class="decision-list">
+        <li>Run data generation and all local checks.</li>
+        <li>Serve the site locally and inspect content, keyboard use, chart behavior, focus, and a 390-pixel viewport.</li>
+        <li>Commit only reviewed artifacts, then push the approved branch.</li>
+        <li>Wait for GitHub Pages to report a built deployment.</li>
+        <li>Read the public URL back in a browser; deployment is not proof until the delivered artifact is checked.</li>
+      </ol>
+
+      <div class="route-grid">
+        <article class="path-card"><h3>Stretch in any medium</h3><p>Show one repaired failure and the check that caught it. A polished final artifact is stronger when the record preserves revision rather than pretending the first attempt worked.</p></article>
+        <article class="path-card"><h3>Optional website/GitHub path</h3><p>Build locally, add a small test, create a repository only if useful, and optionally publish with GitHub Pages. Private or local work can demonstrate the same practices.</p></article>
+      </div>
+
+      <p class="module-links"><a href="https://github.com/buildLittleWorlds/game-of-life-field-guide">Inspect the public repository</a><a href="https://buildlittleworlds.github.io/game-of-life-field-guide/">Open the verified field-guide URL</a><a href="evidence/2026-08-21-module-07.md">Open the full Module 7 evidence record</a></p>
+    </section>
+
+    <section class="section build-module" id="module-08" aria-labelledby="module-08-title">
+      <p class="eyebrow">Module 08 · Critique, disclosure, and handoff</p>
+      <h2 id="module-08-title">From finished artifact to an honest handoff</h2>
+      <p class="reconstruction-note"><strong>Reconstruction notice:</strong> Created August 21, 2026, after the original site build. The model critique is fresh work generated for this record; the contribution and limitation statements synthesize versioned project documentation.</p>
+
+      <h3>Contribution map</h3>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Human and AI contribution map">
+        <table>
+          <caption>Who contributed what—and who remained accountable</caption>
+          <thead><tr><th scope="col">Work</th><th scope="col">AI contribution</th><th scope="col">Human contribution</th></tr></thead>
+          <tbody>
+            <tr><td>Explanation and research</td><td>Drafting, alternatives, question generation, and source organization.</td><td>Purpose, source boundary, claim decisions, and publication responsibility.</td></tr>
+            <tr><td>Design and data</td><td>Direction exploration, implementation support, calculations, and critique.</td><td>Selection criteria, accessibility threshold, interpretation, and exclusions.</td></tr>
+            <tr><td>Code and tests</td><td>Specification-shaped implementation, deterministic tests, repair support, and QA preparation.</td><td>Scope approval, browser inspection, acceptance decisions, and authorization to publish.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Fresh model critique and response</h3>
+      <blockquote><p>The project’s strongest feature is its transparency: sources, deterministic tests, and limitations are visible. However, calling it “AI-built” may overstate model agency, and passing accessibility checks could be read as proof that the whole experience is accessible. The project should clarify human accountability and invite broader user testing.</p></blockquote>
+
+      <div class="evidence-grid">
+        <article class="evidence-panel"><p class="status-label">Accepted</p><h3>Transparency is the strongest evidence</h3><p>The handoff keeps sources, tests, decision records, and limitations together instead of treating the public page as self-validating.</p></article>
+        <article class="evidence-panel"><p class="status-label">Revised</p><h3>“AI-built” needs a contribution map</h3><p>The subtitle can remain a concise course frame only because the process section specifies AI support, human decisions, and responsibility.</p></article>
+        <article class="evidence-panel"><p class="status-label">Rejected</p><h3>Checks do not prove universal accessibility</h3><p>Reject that overclaim. Keyboard, contrast, narrow-layout, and structural checks establish named behaviors; they do not replace testing with a wider range of people and assistive technologies.</p></article>
+      </div>
+
+      <h3>Limitations and handoff</h3>
+      <ul class="decision-list">
+        <li>The simulator uses finite 30-by-30 boundaries; conventional Life assumes an infinite universe.</li>
+        <li>The data chart shows population, not shape, position, meaning, or a complete Life trajectory.</li>
+        <li>The pattern set is intentionally small and does not represent the full Life community.</li>
+        <li>The initial repository history has two commits; the eight teaching records are later reconstructions.</li>
+        <li>The static site has no backend, account, analytics, cookie, API key, or required paid service.</li>
+        <li>A future maintainer should run <code>npm run check</code>, inspect the site locally, and verify the delivered public artifact after any deployment.</li>
+      </ul>
+
+      <h3>Retrospective</h3>
+      <p>The ambitious part of this project is not coding alone. It is the coordination of explanation, evidence, visual decisions, reproducible computation, accessibility, repair, and public accountability. A student can raise the ambition of a completely different medium by making more of those relationships visible.</p>
+
+      <div class="route-grid">
+        <article class="path-card"><h3>Stretch in any medium</h3><p>Ask AI for a critique, then mark at least one point accepted, one revised, and one rejected. End with limitations and a handoff another person can actually use.</p></article>
+        <article class="path-card"><h3>Optional website/GitHub path</h3><p>Complete a README, AI-use disclosure, accessibility statement, limitation record, reproducible check, and deployment readback. Technical complexity has no value unless it strengthens the project’s purpose.</p></article>
+      </div>
+
+      <p class="module-links"><a href="index.html#process">Read the published process, sources, and limitations</a><a href="evidence/2026-08-21-module-08.md">Open the full Module 8 evidence record</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>Behind the Build</strong> is a dated teaching companion to the Fall 2026 Living Patterns instructor project.</p>
+      <p><a href="index.html">Return to the field guide</a> · <a href="#main-content">Return to the beginning of this page</a></p>
+    </div>
+  </footer>
+</body>
+</html>

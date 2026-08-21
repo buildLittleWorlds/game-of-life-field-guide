@@ -5,7 +5,9 @@
   "type": "module",
   "scripts": {
     "generate-data": "node scripts/generate-data.mjs",
-    "test": "node --test",
+    "test": "npm run test:life && npm run test:site",
+    "test:life": "node --test tests/life.test.js",
+    "test:site": "node --test tests/site.test.js",
     "check": "npm run generate-data && npm test"
   }
 }

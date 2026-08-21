@@ -20,16 +20,21 @@ npm run check
 ```
 
 The check regenerates `data/pattern-populations.csv` from `life.js` and runs
-the deterministic test suite.
+two dependency-free suites: eight deterministic Life/data tests and seven
+static site/evidence tests.
 
 ## Architecture
 
 - `life.js`: pure finite-grid B3/S23 computation and pattern fixtures;
 - `app.js`: keyboard/pointer interface, pattern diagrams, and CSV chart;
 - `index.html`: field-guide content and semantic structure;
+- `behind-the-build.html`: eight-module teaching companion with stable anchors;
+- `evidence/`: dated, honestly labeled post-build reconstruction records;
 - `styles.css`: project-local black, white, and Lindenwood-gold design system;
 - `scripts/generate-data.mjs`: reproducible population CSV generator;
-- `tests/life.test.js`: known-pattern and boundary tests.
+- `tests/life.test.js`: eight known-pattern, boundary, series, and CSV tests;
+- `tests/site.test.js`: anchors, IDs, links, headings, runtime/embedding
+  boundaries, and reconstruction-label checks.
 
 The site has no third-party runtime dependency, analytics, cookies, account
 requirement, or autoplay.
@@ -44,3 +49,8 @@ requirement, or autoplay.
 The public deployment was verified in a browser after GitHub reported the
 Pages build complete. Canvas receives a normal external link to the verified
 site; it does not receive an iframe.
+
+The August 21 Behind the Build expansion was created after that original
+deployment receipt. It remains a separately reviewable change until an
+authorized deployment and new public readback verify it; the earlier receipt
+must not be used as evidence that the expansion is already public.
