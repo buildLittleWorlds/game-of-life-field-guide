@@ -15,5 +15,16 @@
     "chart_series": 4,
     "grid_cells": 900,
     "console_errors_or_warnings": 0
+  },
+  "behind_the_build_verification": {
+    "public_url": "https://buildlittleworlds.github.io/game-of-life-field-guide/behind-the-build.html",
+    "verified_commit": "ed42ca360ef7ec04231b35093ac1721e4f0ab69e",
+    "verified_at": "2026-08-21T23:30:37Z",
+    "http_status": 200,
+    "module_anchors": 8,
+    "desktop_width": 1440,
+    "mobile_viewport": "390x844",
+    "document_overflow": false,
+    "console_errors_or_warnings": 0
   }
 }

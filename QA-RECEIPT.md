@@ -72,9 +72,9 @@ than being copied into this public repository.
 
 ## 2026-08-21 local teaching-expansion check
 
-Target: local working branch `codex/living-patterns-course-labs`. No push or
-deployment was attempted, and the public readback above does not verify these
-later files.
+Initial target: local working branch `codex/living-patterns-course-labs`.
+These checks preceded deployment and were later followed by the separate
+public readback recorded below.
 
 ### Automated checks
 
@@ -106,8 +106,17 @@ later files.
 - At 390 pixels, the simulator remained one column, its grid was 358 pixels
   wide, and the document had no horizontal overflow.
 
-### Remaining publication gate
+### Public deployment readback
 
-An authorized publication still requires a new GitHub Pages build and browser
-readback of the delivered `behind-the-build.html` route. Until then, only the
-original August 20 field guide deployment is verified public.
+- Deployed commit: `ed42ca360ef7ec04231b35093ac1721e4f0ab69e`
+- Public route:
+  https://buildlittleworlds.github.io/game-of-life-field-guide/behind-the-build.html
+- Verified: `2026-08-21T23:30:37Z`
+- HTTP result: `200`
+- Browser readback confirmed one H1, all eight stable module anchors, no
+  document overflow at 1440 pixels or 390 by 844 pixels, scroll-contained wide
+  tables, and no console warnings or errors.
+
+This readback verifies the delivered teaching expansion. It does not change
+the separate Canvas approval, placeholder, production-build, or unpublished
+write gates.

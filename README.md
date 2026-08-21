@@ -50,7 +50,7 @@ The public deployment was verified in a browser after GitHub reported the
 Pages build complete. Canvas receives a normal external link to the verified
 site; it does not receive an iframe.
 
-The August 21 Behind the Build expansion was created after that original
-deployment receipt. It remains a separately reviewable change until an
-authorized deployment and new public readback verify it; the earlier receipt
-must not be used as evidence that the expansion is already public.
+The August 21 Behind the Build expansion was created after the original
+deployment receipt, then deployed from commit `ed42ca3` and read back at its
+public route. `PUBLICATION.json` records that separate verification so the
+original field-guide receipt and the later teaching expansion remain distinct.

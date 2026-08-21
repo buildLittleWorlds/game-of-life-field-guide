@@ -32,5 +32,7 @@ exactly once.
 - Added seven static tests for stable anchors, unique IDs, link targets, HTTPS
   evidence routes, heading order, local-runtime constraints, and honest labels;
   retained all eight deterministic Life/data tests.
-- Completed local desktop and 390-pixel browser review. This expansion was not
-  pushed or deployed; the August 20 public receipt does not cover it.
+- Completed local desktop and 390-pixel browser review.
+- Deployed commit `ed42ca3` through GitHub Pages and read back the public
+  `behind-the-build.html` route at desktop and mobile widths with all eight
+  anchors present, no document overflow, and no console warnings or errors.
